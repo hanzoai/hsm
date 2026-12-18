@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/luxfi/crypto/threshold"
+	"lux.network/crypto/threshold"
 )
 
 // ---------------------------------------------------------------------------

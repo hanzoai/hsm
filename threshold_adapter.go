@@ -14,7 +14,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/luxfi/crypto/threshold"
+	"lux.network/crypto/threshold"
 )
 
 // Errors for threshold HSM operations.

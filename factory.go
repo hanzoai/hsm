@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/luxfi/crypto/mldsa"
+	"lux.network/crypto/mldsa"
 )
 
 // NewSigner creates a Signer for the given provider type.
